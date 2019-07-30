@@ -15,4 +15,9 @@
 </p>
 <b>Biografía</b><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en Bogotá. Desde niño sintió curiosidad por los seres vivos. Además, se adentró al mundo de la computación a los 3 años cuando tuvo acceso a su primera computadora. Desde una edad temprana ha dedicado su tiempo libre a la práctica de diferentes deportes y a jugar videojuegos.</p>
 
-</div>
+### Laura Donado
+<p align="center">
+  <img width="300" height="300" src="">
+</p>
+<b> Biografía </b>  
+<p>Nací en Argentina. Soy ingeniera electrónica y estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, jugadora de futbol sala, miembro IEEE y presidente capitulo de CS. Me gustan los videojuegos, programar y las series. </p>

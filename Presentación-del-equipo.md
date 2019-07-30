@@ -10,6 +10,6 @@
 ### Adrián Esteban García Ardila
 
 <p align="center">
-  <img width="157" height="200" src="https://avatars2.githubusercontent.com/u/33211027?s=400&u=3361c5548ec44f8ffc9a307e187a8a886d7e24d6&v=4">
+  <img width="200" height="200" src="https://avatars2.githubusercontent.com/u/33211027?s=400&u=3361c5548ec44f8ffc9a307e187a8a886d7e24d6&v=4">
 </p>
 <b>Biografía</b><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en Bogotá. Desde niño sintió curiosidad por los seres vivos. Además, se adentró al mundo de la computación a los 3 años cuando tuvo acceso a su primera computadora. Desde una edad temprana ha dedicado su tiempo libre a la práctica de diferentes deportes y a jugar videojuegos.</p>

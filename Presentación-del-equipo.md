@@ -21,3 +21,10 @@
 </p>
 <b> Biografía </b>  
 <p>Nací en Argentina. Soy ingeniera electrónica y estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, jugadora de futbol sala, miembro IEEE y presidente capitulo de CS. Me gustan los videojuegos, programar y las series. </p>
+### Juan Camacho
+<p align="center">
+  <img width="300" height="300" src="https://www.facebook.com/photo.php?fbid=1341112586000000&set=a.228229610621642&type=3&theater">
+</p>
+<b> Biografía </b>  
+<p>Estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, 21 Años, Nació en Bogota del 97'.
+ Jugador en la posición de pivote para la la selección de baloncesto de la Universidad Javeriana, Capitán del equipo de baloncesto de la facultad de Ingeniería. Monitor con experiencia en programación básica, diseño y programación orientada a objetos. #BallIsLife #BikeIsLife </p>

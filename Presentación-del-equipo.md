@@ -1,5 +1,5 @@
 ## Equipo: LSE
-## Proyecto: InteractuApp
+## Proyecto: Interactuapp
 
 ## Integrantes
 

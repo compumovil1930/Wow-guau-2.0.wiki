@@ -1,1 +1,1 @@
-®2019 LSE
+<p align="center">®2019 LSE</p>

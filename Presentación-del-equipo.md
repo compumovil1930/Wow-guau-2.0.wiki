@@ -27,7 +27,7 @@
 <p>Estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, 21 Años, Nació en Bogota del 97'.
  Jugador en la posición de pivote para la la selección de baloncesto de la Universidad Javeriana, Capitán del equipo de baloncesto de la facultad de Ingeniería. Monitor con experiencia en programación básica, diseño y programación orientada a objetos. #BallIsLife #BikeIsLife </p>
 
-###Valentina Yate
+### Valentina Yate
 <p align="center">
   <img width="300" height="300" src="">
 <b> Biografía </b>  

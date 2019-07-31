@@ -1,6 +1,3 @@
-## Equipo: LSE
-## Proyecto: Interactuapp
-
 ## Integrantes
 
 <h3> Santiago Lizarazo </h3>

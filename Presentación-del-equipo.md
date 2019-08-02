@@ -5,7 +5,7 @@
 <b> Biografía </b>
 <p>Estudiante de Ingeniería de Sistemas, dedico casi que todo mi tiempo en alguna cosa que tenga que ver con tecnología o matemáticas.</p>
 
-### Adrián Esteban García Ardila
+### Adrián García
 
 <p align="center">
   <img width="300" height="300" src="https://avatars2.githubusercontent.com/u/33211027?s=400&u=3361c5548ec44f8ffc9a307e187a8a886d7e24d6&v=4">

@@ -10,7 +10,7 @@
 <p align="center">
   <img width="300" height="300" src="https://avatars2.githubusercontent.com/u/33211027?s=400&u=3361c5548ec44f8ffc9a307e187a8a886d7e24d6&v=4">
 </p>
-<b>Biografía</b><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en Bogotá. Desde una edad temprana ha dedicado su tiempo libre a la práctica de diferentes deportes y a jugar videojuegos.</p>
+<b>Biografía</b><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en Bogotá. Desde niño ha dedicado su tiempo libre a la práctica de diferentes deportes y a jugar videojuegos.</p>
 
 ### Laura Donado
 <p align="center">

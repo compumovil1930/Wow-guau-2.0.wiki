@@ -1,5 +1,3 @@
-# Prototipos de las pantallas de la aplicación
-
 ## Pantalla de inicio
 ![Pantalla de inicio](https://i.ibb.co/d5cvyw2/1.png)
 ## Recordatorio contraseña

@@ -44,3 +44,5 @@
 ![22](https://i.ibb.co/1fqKgcH/Mockups-Wow-Guau-2-0.png)
 ## Pantalla bienvenida administrador
 ![23](https://i.ibb.co/S6wnkyv/4.png)
+## Crear caminata
+![24](https://i.ibb.co/gDxPtN8/Mockups-Wow-Guau-2-0-1.png)

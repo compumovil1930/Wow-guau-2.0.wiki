@@ -38,3 +38,9 @@
 ![19](https://i.ibb.co/b6s480x/19.png)
 ## Notificación de paseo en la zona
 ![20](https://i.ibb.co/Yb7vLDc/20.png)
+## Calificar caminata
+![21](https://i.ibb.co/gjxt2NX/16.png)
+## Pantalla bienvenida paseador
+![22](https://i.ibb.co/1fqKgcH/Mockups-Wow-Guau-2-0.png)
+## Pantalla bienvenida administrador
+![23](https://i.ibb.co/S6wnkyv/4.png)

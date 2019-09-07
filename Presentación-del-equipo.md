@@ -8,7 +8,7 @@
 ### Adrián García
 
 <p align="center">
-  <img width="300" height="300" src="https://avatars2.githubusercontent.com/u/33211027?s=400&u=3361c5548ec44f8ffc9a307e187a8a886d7e24d6&v=4">
+  <img width="240" height="300" src="https://lh3.googleusercontent.com/_8sGF_cFXmNmCOYJKjThQjlJAiLBsTMwEkv3r3Xh4Qti0DlBUFmMM4E33-U8TCGgoZdfHkMkWRvjGJceIyiruGKVgoGvdG02aqm2w0Y-lPXmwEoizfaG7kQHfIsvl-2k6b4seOQ6xQ=w651-h867-no">
 </p>
 <b>Biografía</b><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en Bogotá. Desde niño ha dedicado su tiempo libre a la práctica de diferentes deportes y a jugar videojuegos.</p>
 

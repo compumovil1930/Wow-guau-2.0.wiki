@@ -30,17 +30,15 @@
 ![16](https://i.ibb.co/0Cp02Dw/16.png)
 ## Selección de mascota para actualizar datos
 ![17](https://i.ibb.co/Dft2RmR/17.png)
-## Solicitud de paseo para paseador
+## Solicitud de mascotas para paseo
 ![18](https://i.ibb.co/wCy9BQ9/18.png)
 ## Monitoreo de mascota
 ![19](https://i.ibb.co/b6s480x/19.png)
 ## Notificación de paseo en la zona
 ![20](https://i.ibb.co/Yb7vLDc/20.png)
-## Calificar caminata
+## Calificar paseo
 ![21](https://i.ibb.co/gjxt2NX/16.png)
-## Pantalla bienvenida paseador
+## Menú prinicipal de paseador
 ![22](https://i.ibb.co/1fqKgcH/Mockups-Wow-Guau-2-0.png)
-## Pantalla bienvenida administrador
-![23](https://i.ibb.co/S6wnkyv/4.png)
-## Crear caminata
+## Crear paseo
 ![24](https://i.ibb.co/gDxPtN8/Mockups-Wow-Guau-2-0-1.png)

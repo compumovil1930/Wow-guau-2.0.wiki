@@ -2,6 +2,10 @@
 <p align="center">
   <img width="300" height="500" src="https://i.ibb.co/d5cvyw2/1.png">
 </p>
+<b>Registro de usuario</b>
+<p align="center">
+  <img width="300" height="500" src="https://i.ibb.co/9n93gJb/4.png">
+</p>
 <b>Recordatorio de contraseña</b>
 <p align="center">
   <img width="300" height="500" src="https://i.ibb.co/HnhGvGV/2.png">
@@ -9,6 +13,10 @@
 <b>Menú principal de dueño</b>
 <p align="center">
   <img width="300" height="500" src="https://i.ibb.co/2WPv07p/4.png">
+</p>
+<b>Menú principal de paseador</b>
+<p align="center">
+  <img width="300" height="500" src="https://i.ibb.co/dgPStw4/5.png">
 </p>
 <b>Perfil de paseador</b>
 <p align="center">

@@ -29,7 +29,7 @@
 
 ### Valentina Yate
 <p align="center">
-  <img width="300" height="300" src="">
+  <img width="300" height="300" src="https://avatars1.githubusercontent.com/u/36569092?s=460&v=4">
 </p>
 <b> Biografía </b>  
 <p>

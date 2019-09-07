@@ -1,10 +1,8 @@
 ## Pantalla de inicio
 ![Pantalla de inicio](https://i.ibb.co/d5cvyw2/1.png)
-## Recordatorio contraseña
+## Recordatorio de contraseña
 ![2](https://i.ibb.co/HnhGvGV/2.png)
-## Recordatorio contraseña exitoso
-![3](https://i.ibb.co/r5PdtT2/3.png)
-## Pantalla de inicio de dueño
+## Menú principal de dueño
 ![4](https://i.ibb.co/2WPv07p/4.png)
 ## Perfil de paseador
 ![5](https://i.ibb.co/5vGq3hx/5.png)
@@ -18,9 +16,9 @@
 ![9](https://i.ibb.co/sCZf3SC/9.png)
 ## Búsqueda de paseadores
 ![10](https://i.ibb.co/dGKRy3T/10.png)
-## Lista de caminatas
+## Búsqueda de paseos
 ![11](https://i.ibb.co/CwWvbJt/11.png)
-## Solicitud de caminata
+## Detalle de paseo
 ![12](https://i.ibb.co/ssgt0LC/12.png)
 ## Selección de mascotas para paseo
 ![13](https://i.ibb.co/pj7T5LH/13.png)

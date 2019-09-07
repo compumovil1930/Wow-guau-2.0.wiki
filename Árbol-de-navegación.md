@@ -1,2 +1,2 @@
 ## Árbol de navegación
-![Diagrama casos de uso](https://i.ibb.co/NjyXNT8/arbol-navegacion.png)
+![Diagrama casos de uso](https://i.ibb.co/N2VwDT5/Untitled-Diagram.png)

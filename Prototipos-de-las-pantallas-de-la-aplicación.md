@@ -86,10 +86,6 @@
 <p align="center">
   <img width="300" height="500" src="https://i.ibb.co/gjxt2NX/16.png">
 </p>
-<b>Menú prinicipal de paseador</b>
-<p align="center">
-  <img width="300" height="500" src="https://i.ibb.co/1fqKgcH/Mockups-Wow-Guau-2-0.png">
-</p>
 <b>Crear paseo</b>
 <p align="center">
   <img width="300" height="500" src="https://i.ibb.co/gDxPtN8/Mockups-Wow-Guau-2-0-1.png">

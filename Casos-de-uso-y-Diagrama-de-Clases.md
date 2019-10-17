@@ -3,4 +3,4 @@
 
 
 ## Diagrama De clases
-![Diagrama de clases](https://i.ibb.co/0FPhsyG/DC-Wow-Gua-Class-Diagram.png)
+![Diagrama de clases](https://i.ibb.co/0XxYbyX/DC-Wow-Gua-Class-Diagram.png)

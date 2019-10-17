@@ -14,7 +14,7 @@
 
 ### Laura Donado
 <p align="center">
-  <img width="300" height="300" src="https://bit.ly/31rUqtU">
+  <img width="300" height="300" src="https://instagram.fbog3-1.fna.fbcdn.net/vp/fd3d73ba8f3c95c09ca12baf633056e2/5E651790/t51.2885-15/sh0.08/e35/s640x640/70705269_169500820764311_6331765911498076680_n.jpg?_nc_ht=instagram.fbog3-1.fna.fbcdn.net&_nc_cat=111%20640w,https://instagram.fbog3-1.fna.fbcdn.net/vp/288da1ae3e857e2a04fbc25d3a2f72d0/5E40A390/t51.2885-15/sh0.08/e35/s750x750/70705269_169500820764311_6331765911498076680_n.jpg?_nc_ht=instagram.fbog3-1.fna.fbcdn.net&_nc_cat=111%20750w,https://instagram.fbog3-1.fna.fbcdn.net/vp/fa6ead31c1bbeaf14f8ee6d03d4c81ee/5E261027/t51.2885-15/e35/s1080x1080/70705269_169500820764311_6331765911498076680_n.jpg?_nc_ht=instagram.fbog3-1.fna.fbcdn.net&_nc_cat=111%201080w">
 </p>
 <b> Biografía </b>  
 <p>Nací en Argentina. Soy ingeniera electrónica y estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, jugadora de futbol sala, miembro IEEE y presidente capitulo de CS. Me gustan los videojuegos, programar y las series. </p>

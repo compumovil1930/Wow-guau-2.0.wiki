@@ -1,5 +1,5 @@
 ## Diagrama Casos de uso
-![Diagrama casos de uso](https://i.ibb.co/720xq4w/casosdeusowowgua.jpg)
+![Diagrama casos de uso](https://i.ibb.co/m591qXD/Modelo-de-casos-de-uso.png)
 
 
 ## Diagrama De clases
